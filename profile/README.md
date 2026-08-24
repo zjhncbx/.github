@@ -27,7 +27,6 @@
 
 | 仓库 | 说明 | 许可 |
 | --- | --- | --- |
-| [zjhncbx.github.io](https://github.com/zjhncbx/zjhncbx.github.io) | 协会官方网站（Astro 静态站点，GitHub Pages 部署） | 见仓库 |
 | [haining-dialect-dictionary](https://github.com/zjhncbx/haining-dialect-dictionary) | 海宁方言辞典（潮人语，吴语数字化协作项目） | GPL-3.0 |
 
 ---
@@ -37,7 +36,7 @@
 - **官网**：<https://www.hncbx.org.cn>
 - **GitHub Pages**：<https://zjhncbx.github.io>
 - **百度百科**：[海宁市潮百相公益发展协会](https://baike.baidu.com/item/%E6%B5%B7%E5%AE%81%E5%B8%82%E6%BD%AE%E7%99%BE%E7%9B%B8%E5%85%AC%E7%9B%8A%E5%8F%91%E5%B1%95%E5%8D%8F%E4%BC%9A/50013029)
-- **微信公众号**：潮百相公益 / 潮人语
+- **微信公众号**：潮百相公益 / 潮人语 / 紫微城记 / 安澜交通
 
 ---
 
