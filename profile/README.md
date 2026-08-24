@@ -34,9 +34,9 @@
 | 仓库 | 说明 | 技术 | 许可 |
 | --- | --- | --- | --- |
 | [haining-dialect-dictionary](https://github.com/zjhncbx/haining-dialect-dictionary) | 海宁方言辞典（潮人语）—— 海宁吴语数字化、规范化、开源共创 | 文档 / 数据 | GPL-3.0 |
-| [HN-Bus-map](https://github.com/zjhncbx/HN-Bus-map) | 海宁公交线路查询（HNbus）—— 高德地图可视化公交线路、站点与时刻表 | JavaScript | 未标注 |
+| [HN-Bus-map](https://github.com/zjhncbx/HN-Bus-map) | 海宁公交线路查询（HNbus）—— 高德地图可视化公交线路、站点与时刻表 | JavaScript | GPL-3.0 |
 | [City-Map-Poster-Generator](https://github.com/zjhncbx/City-Map-Poster-Generator) | 城市肌理地图海报生成器 —— 纯前端一键生成城市地图海报并导出 PNG | JavaScript | MIT |
-| [smart_society](https://github.com/zjhncbx/smart_society) | 社易管（SmartSociety）—— Flutter + HarmonyOS 混合开发的中小组织管理平台 | TypeScript / Flutter | 未标注 |
+| [smart_society](https://github.com/zjhncbx/smart_society) | 社易管（SmartSociety）—— Flutter + HarmonyOS 混合开发的中小组织管理平台 | TypeScript / Flutter | GPL-3.0 |
 | [studentsASR](https://github.com/zjhncbx/studentsASR) | 学生语音识别系统 —— ESP32-S3 + Flask + FunasR 的课堂互动平台 | Python / HTML | MIT |
 
 ---
