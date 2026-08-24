@@ -17,18 +17,27 @@
 
 ## 我们在做什么
 
-- **潮人语 · 海宁方言保护**：记录、整理并数字化海宁吴语。开源项目 [海宁方言辞典](https://github.com/zjhncbx/haining-dialect-dictionary) 正在招募志愿者**重构开发**，实现协作维护与多端开发。
-- **公益传播 · 全媒体矩阵**：通过官网与新媒体渠道传播公益理念、科普知识与地方文化。
-- **志愿服务与社会发展课题**：开展青年志愿服务、社会调研与公益创新实践。
+围绕「兴趣公益与社会创新」，我们以技术、文化与志愿服务推动地方发展：
+
+- **地方文化保护与数字化**：记录、整理并数字化海宁吴语。[海宁方言辞典](https://github.com/zjhncbx/haining-dialect-dictionary)（潮人语）正在招募志愿者**重构开发**，实现协作维护与多端开发。
+- **公共服务与生活方式工具**：贴近本地生活的开源工具，如海宁公交线路查询、城市肌理地图海报生成器。
+- **数字化组织与管理**：面向中小组织打造数字化管理工具，降低组织协作成本。
+- **教育与科技公益**：将语音识别等技术应用于课堂互动等教育场景。
+- **公益传播与研究**：通过官网、新媒体矩阵传播公益理念与地方文化，开展志愿服务与社会发展课题研究。
 
 ---
 
 ## 开源项目
 
-| 仓库 | 说明 | 许可 |
-| --- | --- | --- |
-| [zjhncbx.github.io](https://github.com/zjhncbx/zjhncbx.github.io) | 协会官方网站（Astro 静态站点，GitHub Pages 部署） | 见仓库 |
-| [haining-dialect-dictionary](https://github.com/zjhncbx/haining-dialect-dictionary) | 海宁方言辞典（潮人语，吴语数字化协作项目） | GPL-3.0 |
+我们坚持开源共建，以下为组织公开可参与的部分项目：
+
+| 仓库 | 说明 | 技术 | 许可 |
+| --- | --- | --- | --- |
+| [haining-dialect-dictionary](https://github.com/zjhncbx/haining-dialect-dictionary) | 海宁方言辞典（潮人语）—— 海宁吴语数字化、规范化、开源共创 | 文档 / 数据 | GPL-3.0 |
+| [HN-Bus-map](https://github.com/zjhncbx/HN-Bus-map) | 海宁公交线路查询（HNbus）—— 高德地图可视化公交线路、站点与时刻表 | JavaScript | 未标注 |
+| [City-Map-Poster-Generator](https://github.com/zjhncbx/City-Map-Poster-Generator) | 城市肌理地图海报生成器 —— 纯前端一键生成城市地图海报并导出 PNG | JavaScript | MIT |
+| [smart_society](https://github.com/zjhncbx/smart_society) | 社易管（SmartSociety）—— Flutter + HarmonyOS 混合开发的中小组织管理平台 | TypeScript / Flutter | 未标注 |
+| [studentsASR](https://github.com/zjhncbx/studentsASR) | 学生语音识别系统 —— ESP32-S3 + Flask + FunasR 的课堂互动平台 | Python / HTML | MIT |
 
 ---
 
